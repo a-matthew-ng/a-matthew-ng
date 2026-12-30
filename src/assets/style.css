@@ -153,3 +153,8 @@
 /* Match the footer's white logo treatment in the navbar */
 .brand-isotype{filter:brightness(0) invert(1);opacity:.92}
 .brand:hover .brand-isotype{filter:brightness(0) invert(1) drop-shadow(0 0 13px rgba(141,156,255,.34))}
+
+/* Use the dedicated white SVG asset in both navbar and footer. */
+.brand-isotype{filter:none!important;opacity:1}
+.brand:hover .brand-isotype{filter:drop-shadow(0 0 13px rgba(141,156,255,.34))!important}
+.footer-mark img{filter:none!important;opacity:.92}
