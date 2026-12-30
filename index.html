@@ -1,55 +1,26 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="es" class="scroll-smooth">
-
-<head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Matthew Nuñez | DevOps & Infraestructura</title>
-
-  <!-- FontAwesome -->
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-
-  <!-- Tailwind vía CDN (Sin configuraciones de consola) -->
-  <script src="https://cdn.tailwindcss.com"></script>
-  <link rel="icon" type="image/svg+xml" href="/marcaMW.svg" />
-  <script>
-    tailwind.config = {
-      darkMode: 'class',
-      theme: {
-        extend: {
-          fontFamily: {
-            sans: ['Inter', 'sans-serif'],
-            mono: ['JetBrains Mono', 'monospace'],
-          },
-          colors: {
-            brand: { light: '#b6a1e5', DEFAULT: '#9b82d6', dark: '#7a5bc1', accent: '#8b5cf6' },
-            surface: { 100: '#1e1e24', 200: '#151519', 300: '#0c0c0f', 900: '#050505' }
-          },
-          animation: {
-            'blob': 'blob 7s infinite',
-            'fade-in-up': 'fadeInUp 0.8s ease-out forwards',
-          },
-          keyframes: {
-            blob: {
-              '0%': { transform: 'translate(0px, 0px) scale(1)' },
-              '33%': { transform: 'translate(30px, -50px) scale(1.1)' },
-              '66%': { transform: 'translate(-20px, 20px) scale(0.9)' },
-              '100%': { transform: 'translate(0px, 0px) scale(1)' },
-            },
-            fadeInUp: {
-              '0%': { opacity: '0', transform: 'translateY(20px)' },
-              '100%': { opacity: '1', transform: 'translateY(0)' },
-            }
-          }
-        }
-      }
-    }
-  </script>
-</head>
-
-<body class="bg-[#050505] text-slate-50 antialiased selection:bg-brand selection:text-white">
-  <div id="app"></div>
-  <script type="module" src="/src/main.js"></script>
-</body>
-
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#090b12" />
+    <meta name="description" content="Matthew Nuñez — Software engineering, technology solutions, systems integration and automation. Open to professional opportunities and independent projects." />
+    <meta name="author" content="Matthew Nuñez" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Matthew Nuñez | Technology Solutions & Automation" />
+    <meta property="og:description" content="Software engineering, systems integration, automation and technical operations." />
+    <meta property="og:url" content="https://a-matthew-ng.github.io/a-matthew-ng/" />
+    <title>Matthew Nuñez | Technology Solutions & Automation</title>
+    <link rel="canonical" href="https://a-matthew-ng.github.io/a-matthew-ng/" />
+    <link rel="icon" type="image/svg+xml" href="/marcaMW.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+    <script src="https://cdn.tailwindcss.com"></script>
+  </head>
+  <body>
+    <div id="app"></div>
+    <script type="module" src="/src/main.js"></script>
+  </body>
 </html>
