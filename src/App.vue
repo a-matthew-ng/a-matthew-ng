@@ -9,6 +9,7 @@ import Lab from './components/Lab.vue'
 import Philosophy from './components/Philosophy.vue'
 import Contact from './components/Contact.vue'
 
+const baseUrl = import.meta.env.BASE_URL
 const lang = ref('es')
 const toggleLang = () => { lang.value = lang.value === 'es' ? 'en' : 'es' }
 provide('lang', lang)
@@ -48,7 +49,7 @@ onUnmounted(() => observer?.disconnect())
   </a>
   <footer class="site-footer">
     <a href="#home" class="footer-mark" aria-label="Matthew Nuñez - volver al inicio">
-      <img :src="`${import.meta.env.BASE_URL}marcaMW.svg`" alt="" />
+      <img :src="`baseUrlmarcaMW.svg`" alt="" />
     </a>
     <p>© {{ new Date().getFullYear() }} Matthew Nuñez · {{ lang === 'es' ? 'Tecnología, soluciones y automatización.' : 'Technology, solutions & automation.' }}</p>
     <a href="https://www.linkedin.com/in/matthew-ang-engineer/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn de Matthew Nuñez">LinkedIn <i class="fas fa-arrow-up-right-from-square"></i></a>
