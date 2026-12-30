@@ -135,3 +135,17 @@
 .app-shell.high-contrast main :is(p,small,.service-tags,.product-meta,.hero-proof,.contact-social a){color:#e4e7f1!important}
 .app-shell.reduced-motion *, .app-shell.reduced-motion *::before,.app-shell.reduced-motion *::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}
 @media(max-width:680px){.hero-copy h1{font-size:clamp(43px,11vw,54px)}.hero-description{font-size:15px}.accessibility-widget{left:14px;bottom:14px}.accessibility-trigger{width:46px;height:46px}.brand-card-logo{width:116px;height:116px}}
+
+
+/* Global presentation scale: equivalent to 110% browser zoom */
+.app-shell{zoom:1.1}
+.brand{min-width:190px;min-height:48px}
+.brand-isotype{width:64px;height:52px;max-height:none;object-fit:contain}
+.brand:hover .brand-isotype{transform:scale(1.04);filter:drop-shadow(0 0 13px rgba(141,156,255,.34))}
+.nav-shell{min-height:82px}
+@media(max-width:680px){
+  .app-shell{zoom:1.1}
+  .brand{min-width:0;min-height:42px}
+  .brand-isotype{width:54px;height:44px}
+  .nav-shell{min-height:70px}
+}
