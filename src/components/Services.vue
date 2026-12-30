@@ -1,0 +1,19 @@
+<script setup>
+import { inject } from 'vue'
+const lang = inject('lang')
+const services = [
+  { icon:'fa-laptop-code', number:'01', titleEs:'Desarrollo de software', titleEn:'Software engineering', descEs:'Aplicaciones web y multiplataforma, interfaces, APIs y soluciones backend diseñadas alrededor de necesidades reales.', descEn:'Web and cross-platform applications, interfaces, APIs and backend solutions built around real needs.', tags:'Vue · Angular · TypeScript · .NET · Node.js' },
+  { icon:'fa-gears', number:'02', titleEs:'Automatización e IA', titleEn:'Automation & AI', descEs:'Optimización de tareas y flujos de trabajo mediante automatización e integración práctica de herramientas de IA.', descEn:'Streamline tasks and workflows through automation and practical AI tool integration.', tags:'Workflow · AI integration · Process improvement' },
+  { icon:'fa-network-wired', number:'03', titleEs:'Integración de sistemas', titleEn:'Systems integration', descEs:'Conexión de plataformas, APIs, canales de comunicación y servicios para que los sistemas trabajen de forma coordinada.', descEn:'Connect platforms, APIs, communication channels and services so systems work together.', tags:'REST APIs · Webhooks · Platforms' },
+  { icon:'fa-cloud-arrow-up', number:'04', titleEs:'Infraestructura y despliegues', titleEn:'Infrastructure & deployments', descEs:'Configuración técnica de entornos, dominios, certificados, CORS, Nginx, contenedores y flujos CI/CD.', descEn:'Technical setup of environments, domains, certificates, CORS, Nginx, containers and CI/CD workflows.', tags:'Docker · Azure · CI/CD · Nginx' },
+  { icon:'fa-shield-halved', number:'05', titleEs:'Calidad y operaciones técnicas', titleEn:'Quality & technical operations', descEs:'Diagnóstico y resolución de incidencias, pruebas, estabilización de funcionalidades y acompañamiento técnico.', descEn:'Troubleshooting, testing, feature stabilization and technical support for reliable operations.', tags:'QA · Testing · Troubleshooting' },
+  { icon:'fa-compass-drafting', number:'06', titleEs:'Consultoría e implementación', titleEn:'Technical consulting', descEs:'Análisis de necesidades, selección de enfoques técnicos y acompañamiento durante la configuración e implementación.', descEn:'Understand business needs, shape technical approaches and support configuration and implementation.', tags:'Discovery · Architecture · Enablement' }
+]
+</script>
+<template>
+  <section id="services" class="section section-alt"><div class="section-shell">
+    <div class="section-heading reveal"><p class="section-eyebrow">{{ lang === 'es' ? 'CÓMO PUEDO AYUDAR' : 'HOW I CAN HELP' }}</p><h2>{{ lang === 'es' ? 'Tecnología que resuelve,' : 'Technology that solves,' }} <span>{{ lang === 'es' ? 'no que complica.' : 'not complicates.' }}</span></h2><p>{{ lang === 'es' ? 'Puedo integrarme a un equipo o colaborar de forma independiente para llevar una necesidad desde el análisis hasta una solución funcional.' : 'I can join a team or work independently to take a challenge from discovery to a working solution.' }}</p></div>
+    <div class="services-grid"><article v-for="service in services" :key="service.number" class="service-card reveal"><div class="service-top"><span class="service-number">{{ service.number }}</span><i :class="['fas', service.icon]"></i></div><h3>{{ lang === 'es' ? service.titleEs : service.titleEn }}</h3><p>{{ lang === 'es' ? service.descEs : service.descEn }}</p><div class="service-tags">{{ service.tags }}</div></article></div>
+    <div class="services-foot reveal"><span>{{ lang === 'es' ? '¿Tienes un reto tecnológico?' : 'Have a technology challenge?' }}</span><a href="#contact">{{ lang === 'es' ? 'Cuéntame qué necesitas' : 'Tell me what you need' }} <i class="fas fa-arrow-right"></i></a></div>
+  </div></section>
+</template>
