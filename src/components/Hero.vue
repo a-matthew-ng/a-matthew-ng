@@ -20,7 +20,7 @@ const lang = inject('lang')
       </div>
       <div class="hero-visual reveal" aria-label="Technology solution areas">
         <div class="visual-orbit orbit-one"></div><div class="visual-orbit orbit-two"></div>
-        <div class="visual-core"><img :src="`baseUrlmarcaMW.svg`" alt="Isologo MW de Matthew Nuñez" /><small>TECH<br/>SOLUTIONS</small></div>
+        <div class="visual-core"><img :src="baseUrl + 'marcaMW.svg'" alt="Isologo MW de Matthew Nuñez" /><small>TECH<br/>SOLUTIONS</small></div>
         <div class="orbit-label label-code"><i class="fas fa-code"></i><span>Software</span></div>
         <div class="orbit-label label-cloud"><i class="fas fa-cloud"></i><span>Infrastructure</span></div>
         <div class="orbit-label label-ai"><i class="fas fa-wand-magic-sparkles"></i><span>Automation</span></div>
