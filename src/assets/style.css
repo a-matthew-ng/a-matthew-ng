@@ -35,7 +35,7 @@
 .product-card{transition:transform .35s ease,border-color .35s ease,box-shadow .35s ease}
 .product-card:hover{transform:translateY(-6px);border-color:rgba(141,156,255,.38)}
 .product-visual>*,.docx-sheet,.worm-window{transition:transform .45s cubic-bezier(.2,.8,.2,1)}
-.product-card:hover .docx-brand-card{transform:translateY(-5px) scale(1.025);box-shadow:0 29px 65px rgba(0,0,0,.4),0 0 0 8px rgba(255,255,255,.05)}
+.product-card:hover .docx-brand-card{transform:translateY(-5px) scale(1.025);box-shadow:none}
 .product-card:hover .worm-window{transform:translateY(-6px) scale(1.035)}
 .contact-shell .section-eyebrow{animation:eyebrow-glow 5s ease-in-out infinite}
 .site-footer{backdrop-filter:blur(12px)}
