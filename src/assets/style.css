@@ -149,3 +149,7 @@
   .brand-isotype{width:54px;height:44px}
   .nav-shell{min-height:70px}
 }
+
+/* Match the footer's white logo treatment in the navbar */
+.brand-isotype{filter:brightness(0) invert(1);opacity:.92}
+.brand:hover .brand-isotype{filter:brightness(0) invert(1) drop-shadow(0 0 13px rgba(141,156,255,.34))}
