@@ -11,3 +11,47 @@
 @media(max-width:900px){.desktop-nav{gap:16px}.desktop-nav>a:not(.nav-cta){font-size:11px}.hero-grid{gap:20px;grid-template-columns:1fr  .8fr}.hero-visual{transform:scale(.88)}.services-grid{grid-template-columns:repeat(2,1fr)}}
 @media(max-width:680px){html{scroll-padding-top:75px}.nav-shell{padding:15px 20px}.brand-caption{font-size:8px}.desktop-nav{display:none}.mobile-actions{display:flex;align-items:center;gap:18px}.mobile-nav{display:flex;flex-direction:column;gap:0;padding:8px 22px 17px;background:rgba(9,11,18,.97);border-top:1px solid var(--line)}.mobile-nav a{padding:12px 0;border-bottom:1px solid rgba(255,255,255,.05)}.hero-section{min-height:auto;padding:132px 21px 70px}.hero-grid{grid-template-columns:1fr;gap:8px}.hero-copy h1{font-size:48px;letter-spacing:-2.6px}.hero-description{font-size:13px}.hero-visual{height:300px;transform:none;margin-top:0}.orbit-one{width:260px;height:260px}.orbit-two{width:195px;height:195px}.visual-core{width:112px;height:112px}.label-code{top:20px;left:0}.label-cloud{top:55px;right:0}.label-ai{bottom:54px;left:0}.label-link{bottom:18px;right:0}.orbit-label{font-size:9px;padding:9px 11px}.visual-note{right:5px;bottom:-5px}.scroll-cue{left:21px;bottom:18px}.section{padding:76px 20px}.section-heading{margin-bottom:33px}.section-heading h2,.lab-intro h2{font-size:35px;letter-spacing:-1.7px}.services-grid{grid-template-columns:1fr}.service-card{min-height:0;padding:22px}.services-foot,.lab-bottom{align-items:flex-start;flex-direction:column;line-height:1.6}.lab-intro{align-items:flex-start;flex-direction:column}.lab-wordmark{font-size:26px}.product-grid{grid-template-columns:1fr}.product-visual{height:190px}.product-info p{min-height:0}.contact-section{padding:82px 20px}.contact-shell h2{font-size:39px;letter-spacing:-1.8px}.contact-actions{flex-direction:column}.contact-actions .button{width:100%}.site-footer{padding:20px;flex-wrap:wrap}.site-footer p{order:3;width:100%;line-height:1.6}.whatsapp-float{right:15px;bottom:15px;width:45px;height:45px}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;animation-duration:.01ms!important;transition-duration:.01ms!important}.reveal{opacity:1;transform:none}}
+
+
+/* --- MW brand signature & motion layer --- */
+.ambient-three{width:520px;height:520px;top:1450px;left:38%;background:#8d9cff;opacity:.055;filter:blur(125px)}
+.brand-wordmark{display:block;width:174px;height:auto;max-height:43px;object-fit:contain;transition:transform .35s ease,filter .35s ease}
+.brand:hover .brand-wordmark{transform:translateY(-2px);filter:drop-shadow(0 0 12px rgba(141,156,255,.28))}
+.visual-core{position:relative;animation:core-float 6s ease-in-out infinite}
+.visual-core img{width:78px;height:78px;object-fit:contain;filter:brightness(0) invert(1);opacity:.9;margin-bottom:4px}
+.visual-core small{font-size:7px;letter-spacing:2.2px}
+.visual-orbit{transform-origin:center;will-change:transform}
+.orbit-one{animation:orbit-turn 32s linear infinite}
+.orbit-two{animation:orbit-turn 23s linear infinite reverse}
+.orbit-label{animation:label-drift 5.5s ease-in-out infinite;transition:transform .25s ease,border-color .25s ease,box-shadow .25s ease}
+.label-cloud{animation-delay:-1.2s}.label-ai{animation-delay:-2.4s}.label-link{animation-delay:-3.6s}
+.orbit-label:hover{transform:translateY(-5px) scale(1.04);border-color:rgba(141,156,255,.55);box-shadow:0 14px 36px #0008,0 0 24px rgba(141,156,255,.12)}
+.status-dot{animation:status-pulse 2.2s ease-in-out infinite}
+.eyebrow{animation:eyebrow-glow 5s ease-in-out infinite}
+.button-primary{box-shadow:0 8px 25px rgba(141,156,255,.13)}
+.button-primary:hover{box-shadow:0 12px 32px rgba(141,156,255,.25)}
+.service-card,.product-card{will-change:transform}
+.service-card:hover,.product-card:hover{box-shadow:0 20px 55px rgba(0,0,0,.22)}
+.product-card{transition:transform .35s ease,border-color .35s ease,box-shadow .35s ease}
+.product-card:hover{transform:translateY(-6px);border-color:rgba(141,156,255,.38)}
+.product-visual>*,.docx-sheet,.worm-window{transition:transform .45s cubic-bezier(.2,.8,.2,1)}
+.product-card:hover .docx-sheet{transform:rotate(-3deg) translateY(-7px) scale(1.035)}
+.product-card:hover .worm-window{transform:translateY(-6px) scale(1.035)}
+.contact-shell .section-eyebrow{animation:eyebrow-glow 5s ease-in-out infinite}
+.site-footer{backdrop-filter:blur(12px)}
+.footer-mark{display:flex;align-items:center;width:43px;height:43px;justify-content:center;border:1px solid var(--line);border-radius:12px;background:rgba(255,255,255,.025);transition:border-color .25s,transform .25s,box-shadow .25s}
+.footer-mark img{width:29px;height:29px;object-fit:contain;filter:brightness(0) invert(1);opacity:.82}
+.footer-mark:hover{transform:translateY(-3px);border-color:rgba(141,156,255,.55);box-shadow:0 8px 25px rgba(141,156,255,.12)}
+.site-footer>a:last-child{display:inline-flex;align-items:center;gap:7px;color:#c4cbff;transition:color .2s,transform .2s}
+.site-footer>a:last-child:hover{color:#fff;transform:translateY(-2px)}
+.whatsapp-float{animation:whatsapp-breathe 3.5s ease-in-out infinite}
+.reveal{transform:translateY(28px) scale(.99);transition:opacity .75s cubic-bezier(.2,.7,.2,1),transform .75s cubic-bezier(.2,.7,.2,1)}
+.reveal.active{transform:translateY(0) scale(1)}
+@keyframes orbit-turn{from{transform:rotate(-25deg)}to{transform:rotate(335deg)}}
+@keyframes core-float{0%,100%{transform:translateY(0) rotate(-8deg)}50%{transform:translateY(-11px) rotate(-5deg)}}
+@keyframes label-drift{0%,100%{translate:0 0}50%{translate:0 -8px}}
+@keyframes status-pulse{0%,100%{box-shadow:0 0 0 0 rgba(124,229,194,.35)}50%{box-shadow:0 0 0 6px rgba(124,229,194,0)}}
+@keyframes eyebrow-glow{0%,100%{border-color:var(--line)}50%{border-color:rgba(141,156,255,.34)}}
+@keyframes whatsapp-breathe{0%,100%{box-shadow:0 8px 25px #0007,0 0 0 0 rgba(31,189,120,.18)}50%{box-shadow:0 8px 25px #0007,0 0 0 9px rgba(31,189,120,0)}}
+@media(max-width:680px){.brand-wordmark{width:154px;max-height:38px}.visual-core img{width:65px;height:65px}.footer-mark{width:39px;height:39px}}
+@media(prefers-reduced-motion:reduce){.ambient,.visual-core,.visual-orbit,.orbit-label,.status-dot,.eyebrow,.whatsapp-float{animation:none!important}.product-card,.service-card,.button,.brand-wordmark{transition:none!important}}
