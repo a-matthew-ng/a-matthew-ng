@@ -15,7 +15,7 @@ onUnmounted(() => window.removeEventListener('scroll', handleScroll))
   <header class="site-header" :class="{ 'is-scrolled': isScrolled }">
     <nav class="nav-shell" aria-label="Main navigation">
       <a href="#home" class="brand" @click="closeMenu" aria-label="Matthew Nuñez - inicio">
-        <img class="brand-wordmark" :src="baseUrl + 'transparente.png'" alt="Matthew Nuñez" />
+        <img class="brand-wordmark brand-isotype" :src="baseUrl + 'marcaMW.svg'" alt="Isologo MW" />
       </a>
       <div class="desktop-nav">
         <a href="#expertise">{{ lang === 'es' ? 'Capacidades' : 'Expertise' }}</a>
