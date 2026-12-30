@@ -26,8 +26,7 @@ const lang = inject('lang')
         <div class="brand-card">
           <div class="brand-card-top"><span class="brand-card-kicker">PERSONAL BRAND</span><span class="brand-card-status"><i></i> AVAILABLE</span></div>
           <div class="brand-card-logo"><img :src="baseUrl + 'marcaMW1.png'" alt="Isologo MW en lavanda" /></div>
-          <div class="brand-card-name">MATTHEW NUÑEZ</div>
-          <div class="brand-card-role">{{ lang === 'es' ? 'TECHNOLOGY SOLUTIONS' : 'TECHNOLOGY SOLUTIONS' }}</div>
+          <div class="brand-card-role">{{ lang === 'es' ? 'ISÓLOGO · MARCA PERSONAL' : 'ISOTYPE · PERSONAL BRAND' }}</div>
           <div class="brand-card-line"></div>
           <div class="brand-card-bottom"><span>ENGINEERING</span><span>·</span><span>INTEGRATION</span><span>·</span><span>AUTOMATION</span></div>
         </div>
