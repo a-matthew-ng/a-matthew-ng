@@ -18,14 +18,24 @@ const lang = inject('lang')
         </div>
         <div class="hero-proof"><span>4+ {{ lang === 'es' ? 'años en tecnología' : 'years in technology' }}</span><span class="proof-divider"></span><span>{{ lang === 'es' ? 'Software · Sistemas · Operaciones' : 'Software · Systems · Operations' }}</span></div>
       </div>
-      <div class="hero-visual reveal" aria-label="Technology solution areas">
-        <div class="visual-orbit orbit-one"></div><div class="visual-orbit orbit-two"></div>
-        <div class="visual-core"><img :src="baseUrl + 'marcaMW.svg'" alt="Isologo MW de Matthew Nuñez" /><small>TECH<br/>SOLUTIONS</small></div>
-        <div class="orbit-label label-code"><i class="fas fa-code"></i><span>Software</span></div>
-        <div class="orbit-label label-cloud"><i class="fas fa-cloud"></i><span>Infrastructure</span></div>
-        <div class="orbit-label label-ai"><i class="fas fa-wand-magic-sparkles"></i><span>Automation</span></div>
-        <div class="orbit-label label-link"><i class="fas fa-diagram-project"></i><span>Integration</span></div>
-        <div class="visual-note"><span class="note-line"></span>{{ lang === 'es' ? 'De la idea a la operación' : 'From idea to operation' }}</div>
+      <div class="hero-visual hero-showcase reveal" :aria-label="lang === 'es' ? 'Áreas de soluciones tecnológicas' : 'Technology solution areas'">
+        <div class="showcase-glow"></div>
+        <div class="showcase-grid"></div>
+        <div class="showcase-orbit showcase-orbit-one"></div>
+        <div class="showcase-orbit showcase-orbit-two"></div>
+        <div class="brand-card">
+          <div class="brand-card-top"><span class="brand-card-kicker">PERSONAL BRAND</span><span class="brand-card-status"><i></i> AVAILABLE</span></div>
+          <div class="brand-card-logo"><img :src="baseUrl + 'marcaMW1.png'" alt="Isologo MW en lavanda" /></div>
+          <div class="brand-card-name">MATTHEW NUÑEZ</div>
+          <div class="brand-card-role">{{ lang === 'es' ? 'TECHNOLOGY SOLUTIONS' : 'TECHNOLOGY SOLUTIONS' }}</div>
+          <div class="brand-card-line"></div>
+          <div class="brand-card-bottom"><span>ENGINEERING</span><span>·</span><span>INTEGRATION</span><span>·</span><span>AUTOMATION</span></div>
+        </div>
+        <div class="showcase-chip chip-software"><span class="chip-icon"><i class="fas fa-code"></i></span><span><b>Software</b><small>{{ lang === 'es' ? 'Desarrollo' : 'Development' }}</small></span></div>
+        <div class="showcase-chip chip-infra"><span class="chip-icon"><i class="fas fa-cloud"></i></span><span><b>{{ lang === 'es' ? 'Infraestructura' : 'Infrastructure' }}</b><small>Cloud & deployment</small></span></div>
+        <div class="showcase-chip chip-automation"><span class="chip-icon"><i class="fas fa-wand-magic-sparkles"></i></span><span><b>{{ lang === 'es' ? 'Automatización' : 'Automation' }}</b><small>AI & workflows</small></span></div>
+        <div class="showcase-chip chip-integration"><span class="chip-icon"><i class="fas fa-diagram-project"></i></span><span><b>{{ lang === 'es' ? 'Integración' : 'Integration' }}</b><small>Connected systems</small></span></div>
+        <div class="showcase-caption"><span></span>{{ lang === 'es' ? 'De la idea a la operación' : 'From idea to operation' }}</div>
       </div>
     </div>
     <a class="scroll-cue" href="#expertise"><span>{{ lang === 'es' ? 'DESCUBRE MÁS' : 'SCROLL TO EXPLORE' }}</span><i class="fas fa-arrow-down"></i></a>
