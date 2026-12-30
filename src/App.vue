@@ -32,6 +32,7 @@ onUnmounted(() => observer?.disconnect())
 <template>
   <div class="ambient ambient-one"></div>
   <div class="ambient ambient-two"></div>
+  <div class="ambient ambient-three"></div>
   <Navbar />
   <main>
     <Hero />
@@ -46,8 +47,10 @@ onUnmounted(() => observer?.disconnect())
     <i class="fab fa-whatsapp"></i>
   </a>
   <footer class="site-footer">
-    <a href="#home" class="footer-mark">MW<span>.</span></a>
+    <a href="#home" class="footer-mark" aria-label="Matthew Nuñez - volver al inicio">
+      <img :src="`${import.meta.env.BASE_URL}marcaMW.svg`" alt="" />
+    </a>
     <p>© {{ new Date().getFullYear() }} Matthew Nuñez · {{ lang === 'es' ? 'Tecnología, soluciones y automatización.' : 'Technology, solutions & automation.' }}</p>
-    <a href="https://github.com/a-matthew-ng" target="_blank" rel="noopener noreferrer">GitHub <i class="fas fa-arrow-up-right-from-square"></i></a>
+    <a href="https://www.linkedin.com/in/matthew-ang-engineer/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn de Matthew Nuñez">LinkedIn <i class="fas fa-arrow-up-right-from-square"></i></a>
   </footer>
 </template>
