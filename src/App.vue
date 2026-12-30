@@ -57,7 +57,7 @@ onUnmounted(() => observer?.disconnect())
     <AccessibilityPanel />
     <footer class="site-footer">
       <a href="#home" class="footer-mark" aria-label="Matthew Nuñez - volver al inicio">
-        <img :src="baseUrl + 'marcaMW.svg'" alt="" />
+        <img :src="baseUrl + 'marcaMW-white.svg'" alt="" />
       </a>
       <p>© {{ new Date().getFullYear() }} Matthew Nuñez · {{ lang === 'es' ? 'Tecnología, soluciones y automatización.' : 'Technology, solutions & automation.' }}</p>
       <a href="https://www.linkedin.com/in/matthew-ang-engineer/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn de Matthew Nuñez">LinkedIn <i class="fas fa-arrow-up-right-from-square"></i></a>
